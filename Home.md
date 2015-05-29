@@ -12,6 +12,7 @@ Deforminator_PIL is a matlab graphical user interface for deformable linear regi
 
 The original algorithm and interface was developed by [Tatsuya Arai](https://github.com/araitatsuya) in early 2014, and has undergone a few revisions since its first incarnation. [Rui Carlos Sá](https://github.com/ruicarsa) added a "wrapper", shared it using git and added a few add-ons in March 2014;  [Amran Asadi](https://github.com/aasadi) significantly improved usability of the GUI and produced a compiled version that only requires the free [Matlab runtime environment](http://www.mathworks.com/products/compiler/mcr/) (not full Matlab).  
 
+Current there are two branches, the master branch (original) and the "AKA_Deforminator". We suggest you use this last one. Some data entry issues have to be ironed out before we can merge the two branches.  
 
 ## Using Deforminator_PIL
 ### Keyboard Shortcuts

@@ -42,7 +42,7 @@ Size 256 x 256 x 'number of images'
 * IM_unref – original unregistered images
 * Area_Change_def – Area change induced by deformation.  
 The sum of the area change inside the reference ROI is an estimate of the change in volume introduced by registration.
-Volume changes >10% (<.9 or >1.1) are outside the range of validity of the method.
+Volume changes >10% (<.9 or >1.1) are outside the range of validity of the method and **must be discarded**.
 
 Images 256x256
 * referenceROI – Reference ROI 

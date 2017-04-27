@@ -37,19 +37,20 @@ Follow instructions in folder: [Deforminator_PIL/for_testing/](https://github.co
 
 ### Main outputs
 Size 256 x 256 x 'number of images'
-IM_def_corr – deformed images
-IM_unref – original unregistered images
-Area_Change_def – Area change induced by deformation.  
+
+* IM_def_corr – deformed images
+* IM_unref – original unregistered images
+* Area_Change_def – Area change induced by deformation.  
 The sum of the area change inside the reference ROI is an estimate of the change in volume introduced by registration.
 Volume changes >10% (<.9 or >1.1) are outside the range of validity of the method.
 
 Images 256x256
-referenceROI – Reference ROI 
-refIM - Reference Image
+* referenceROI – Reference ROI 
+* refIM - Reference Image
 
 Vectors ('number of images' x 1):
-Breathhold – vector signaling images to be excluded due to bad breatholds    
-Imageq – vector indicating ‘bad’ images (acquisition problem, you can typically ignore this one in SVI)
+* Breathhold – vector signaling images to be excluded due to bad breatholds    
+* Imageq – vector indicating ‘bad’ images (acquisition problem, you can typically ignore this one in SVI)
  
 
 <In progress>
